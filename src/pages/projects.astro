@@ -1,0 +1,128 @@
+---
+import '../css/styles.css';
+import '../css/projects.css';
+
+import imagePlaceholder from '../images/placeholder.png';
+import githubLogo from '../images/github_logo.png';
+
+import Navigation from '../components/navigation.astro';
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <link rel="icon" href="favicon.ico">
+    <script> import '../scripts/globals.js'; </script>
+</head>
+
+<body>
+    <header>
+        <Navigation />
+    </header>
+
+    <main>
+        <h1>Projects</h1>
+        <section>
+            <h2>Top Projects</h2>
+            <ol class="top-project-list">
+                <li><a href="#project1">
+                    <img src={imagePlaceholder.src} alt="Project 1 Name">
+                    <p>Project 1 Name</p>
+                </a></li>
+                <li><a href="#project2">
+                    <img src={imagePlaceholder.src} alt="Project 2 Name">
+                    <p>Project 2 Name</p>
+                </a></li>
+                <li><a href="#project3">
+                    <img src={imagePlaceholder.src} alt="Project 3 Name">
+                    <p>Project 3 Name</p>
+                </a></li>
+                <li><a href="#project4">
+                    <img src={imagePlaceholder.src} alt="Project 4 Name">
+                    <p>Project 4 Name</p>
+                </a></li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Timeline</h2>
+            <ul class="timeline-list">
+                <li>
+                    <project-card id="project1">
+                        <p>Month Year</p>
+                        <h3>Project 1 Name</h3>
+                        <img src={imagePlaceholder.src} alt="Project 1 Name">
+                        <div>
+                            <a href="gamelink">Play the Game!</a>
+                            <a href="githubrepo">Github Repo</a>
+                        </div>
+                            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
+                    </project-card>
+                </li>
+                <li>
+                    <project-card id="project2">
+                        <p>Month Year</p>
+                        <h3>Project 2 Name</h3>
+                        <img src={imagePlaceholder.src} alt="Project 2 Name">
+                        <div>
+                            <a href="gamelink">Play the Game!</a>
+                            <a href="githubrepo">Github Repo</a>
+                        </div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
+                    </project-card>
+                </li>
+                <li>
+                    <project-card id="project3">
+                        <p>Month Year</p>
+                        <h3>Project 3 Name</h3>
+                        <img src={imagePlaceholder.src} alt="Project 3 Name">
+                        <div>
+                            <a href="gamelink">Play the Game!</a>
+                            <a href="githubrepo">Github Repo</a>
+                        </div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
+                    </project-card>
+                </li>
+                <li>
+                    <project-card id="project4">
+                        <p>Month Year</p>
+                        <h3>Project 4 Name</h3>
+                        <img src={imagePlaceholder.src} alt="Project 4 Name">
+                        <div>
+                            <a href="gamelink">Play the Game!</a>
+                            <a href="githubrepo">Github Repo</a>
+                        </div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
+                    </project-card>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <nav>
+            <ul>
+                <li><a href="https://github.com/BreeTass">
+                    <img src={githubLogo.src} alt="Github Profile Link" width="30" height="30">
+                </a></li>
+                <li><a href="https://www.linkedin.com/in/bree-tassinari">
+                    <img src={imagePlaceholder.src} alt="Linkedin Profile Link" width="30" height="30">
+                </a></li>
+                <li><a href="https://discord.com/users/515930224052011009">
+                    <img src={imagePlaceholder.src} alt="Discord Profile Link" width="30" height="30">
+                </a></li>
+                <li><a href="https://www.instagram.com/breetassinari/">
+                    <img src={imagePlaceholder.src} alt="Instagram Profile Link" width="30" height="30">
+                </a></li>
+            </ul>
+        </nav>
+
+        <p>Made by Bree Tassinari</p>
+        <button type="button">Back to Top</button>
+    </footer>
+</body>
+
+</html>
