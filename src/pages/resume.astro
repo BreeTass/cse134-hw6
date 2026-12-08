@@ -1,16 +1,19 @@
 ---
-import '../css/resume.css';
 import BasicLayout from '../layouts/BasicLayout.astro';
+import resume from '../documents/Resume Updated 10-27-26.pdf';
 ---
 <BasicLayout title="About Me">
+    <Fragment slot="style">
+        <script>import '../css/resume.css';</script>
+    </Fragment>
     <Fragment slot="main">
         <h1>Resume</h1>
-        <dialog id="popup">
-            Thank you for downloading!
-            <br>
-            <button command="close" commandfor="popup">Close</button>
-        </dialog>
-        <button type="button" command="show-modal" commandfor="popup">Download</button><br />
-        <iframe src="documents/Resume%20Updated%2010-27-26.pdf" width="600" height="800"></iframe>
+        <a class="download-button" href={resume} download >
+            <button type="button">
+                Download PDF
+            </button>
+        </a>
+        <br />
+        <iframe src={resume} width="600" height="800"></iframe>
     </Fragment>
 </BasicLayout>

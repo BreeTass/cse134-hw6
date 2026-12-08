@@ -176,6 +176,7 @@ button:focus, input:focus, textarea:focus, iframe:focus {
 }
 
 form {
+    box-sizing: border-box;
     width: 100%;
     background-color: var(--bright-accent-color);
     border-radius: 2rem;

@@ -4,3 +4,7 @@ iframe {
     height: auto;
     border: none;
 }
+
+.download-button button {
+    width: 100%;
+}

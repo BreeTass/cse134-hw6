@@ -1,8 +1,10 @@
 ---
-import '../css/contact.css';
 import BasicLayout from '../layouts/BasicLayout.astro';
 ---
 <BasicLayout title="Contact">
+    <Fragment slot="style">
+        <script>import '../css/contact.css';</script>
+    </Fragment>
     <Fragment slot="main">
         <h1>Contact</h1>
         <h2>Send a message!</h2>

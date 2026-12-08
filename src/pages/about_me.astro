@@ -1,10 +1,12 @@
 ---
-import '../css/about-me.css';
 import imagePlaceholder from '../images/placeholder.png';
 import BasicLayout from '../layouts/BasicLayout.astro';
 ---
 
 <BasicLayout title="About Me">
+    <Fragment slot="style">
+        <script>import '../css/about-me.css';</script>
+    </Fragment>
     <Fragment slot="main">
         <article>
             <h1>About Me</h1>

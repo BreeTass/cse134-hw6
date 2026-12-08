@@ -1,10 +1,12 @@
 ---
-import '../css/projects.css';
 import imagePlaceholder from '../images/placeholder.png';
 import BasicLayout from '../layouts/BasicLayout.astro';
 ---
 
 <BasicLayout title="Projects">
+    <Fragment slot="style">
+        <script>import '../css/projects.css';</script>
+    </Fragment>
     <Fragment slot="main">
         <h1>Projects</h1>
         <section>
