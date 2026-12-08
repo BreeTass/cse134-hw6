@@ -5,13 +5,11 @@ const allProjects = Object.values(import.meta.glob('./projectDetails/*.md', { ea
 ---
 
 <BasicLayout title="Projects">
-    <Fragment slot="style">
-        <script>import '../css/projects.css';</script>
-    </Fragment>
+    <link slot="style" rel="stylesheet" href="/css/projects.css">
     <Fragment slot="main">
         <h1>Projects</h1>
         <section>
-            <h2>Top Projects <a href="./projectDetails/project1">This is a test</a></h2>
+            <h2>Top Projects</h2>
             <ol class="top-project-list">
                 <li><a href="#project1">
                     <img src={imagePlaceholder.src} alt="Project 1 Name">
@@ -39,7 +37,7 @@ const allProjects = Object.values(import.meta.glob('./projectDetails/*.md', { ea
                     <project-card id={project.frontmatter.id}>
                         <p>{project.frontmatter.pubDate}</p>
                         <h3>{project.frontmatter.title}</h3>
-                        <img src={project.frontmatter.image.url} alt={project.frontmatter.image.alt}>
+                        <img src={project.frontmatter.image.url} width="500px" alt={project.frontmatter.image.alt}>
                         <nav>
                             <a href={project.frontmatter.gameLink}>Play the Game!</a>
                             <a href={project.frontmatter.githubLink}>Github Repo</a>
@@ -48,18 +46,6 @@ const allProjects = Object.values(import.meta.glob('./projectDetails/*.md', { ea
                         <a href={project.url}>Read More</a>
                     </project-card>
                 </li>)}
-                <!-- <li>
-                    <project-card id="project4">
-                        <p>Month Year</p>
-                        <h3>Project 4 Name</h3>
-                        <img src={imagePlaceholder.src} alt="Project 4 Name">
-                        <div>
-                            <a href="gamelink">Play the Game!</a>
-                            <a href="githubrepo">Github Repo</a>
-                        </div>
-                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
-                    </project-card>
-                </li> -->
             </ul>
         </section>
     </Fragment>

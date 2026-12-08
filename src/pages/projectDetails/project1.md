@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/ProjectLayout.astro
 title: 'Project 1'
-id: 'project2'
+id: 'project1'
 pubDate: 'Month1 Year1'
 author: 'Bree Tassinari'
 image:

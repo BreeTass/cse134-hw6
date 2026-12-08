@@ -1,5 +1,4 @@
 ---
-import '../css/styles.css';
 import Navigation from '../components/navigation.astro';
 import Footer from '../components/footer.astro';
 const { title } = Astro.props;
@@ -13,6 +12,7 @@ const { title } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{ title }</title>
     <script> import '../scripts/globals.js'; </script>
+    <link rel="stylesheet" href="/css/styles.css">
     <slot name="style" />
 </head>
 
