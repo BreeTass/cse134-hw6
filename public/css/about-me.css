@@ -15,3 +15,60 @@ article {
     margin: 2rem 0;
     border-radius: 1rem;
 }
+
+.web-component {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    gap: 1rem;
+}
+
+.web-component p {
+    margin: 0;
+    padding: 0;
+}
+
+pokemon-api {
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+    background-color: var(--bright-accent-color);
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    --panel-background: var(--main-bg-color, white);
+    --panel-text-color: var(--dark-accent-color, black);
+}
+
+pokemon-api pokemon-body {
+    background-color: var(--panel-background);
+    color: var(--panel-text-color);
+    padding: 1rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: center;
+}
+
+pokemon-api p {
+    margin: 0;
+    padding: 0;
+}
+
+pokemon-api button {
+    width: 100%;
+}
+
+#pokemon-image {
+    width: 100%;
+    max-width: 300px;
+}
+
+#pokemon-toggle {
+    display: none;
+}

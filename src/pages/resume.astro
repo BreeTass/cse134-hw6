@@ -3,7 +3,7 @@ import BasicLayout from '../layouts/BasicLayout.astro';
 import resume from '../documents/Resume Updated 10-27-26.pdf';
 ---
 <BasicLayout title="About Me">
-    <link slot="style" rel="stylesheet" href="/css/resume.css">
+    <link slot="head" rel="stylesheet" href="/css/resume.css">
     <Fragment slot="main">
         <h1>Resume</h1>
         <a class="download-button" href={resume} download >

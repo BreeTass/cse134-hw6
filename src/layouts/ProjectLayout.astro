@@ -3,7 +3,7 @@ import BasicLayout from './BasicLayout.astro';
 const { frontmatter } = Astro.props;
 ---
 <BasicLayout title={frontmatter.title}>
-    <link slot="style" rel="stylesheet" href="/css/project-layout.css">
+    <link slot="head" rel="stylesheet" href="/css/project-layout.css">
     <Fragment slot="main">
         <h1>{frontmatter.title}</h1>
         <p>{frontmatter.pubDate}</p>
