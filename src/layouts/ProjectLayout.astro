@@ -1,0 +1,14 @@
+---
+import BasicLayout from './BasicLayout.astro';
+import '../css/project-layout.css';
+const { frontmatter } = Astro.props;
+---
+<BasicLayout title={frontmatter.title}>
+    <Fragment slot="main">
+        <h1>{frontmatter.title}</h1>
+        <p>{frontmatter.pubDate}</p>
+        <img src={frontmatter.image.url} width="300" alt={frontmatter.image.alt} />
+        <p class="project-details">{frontmatter.details}</p>
+        <slot />
+    </Fragment>
+</BasicLayout>

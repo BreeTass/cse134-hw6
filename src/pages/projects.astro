@@ -1,6 +1,7 @@
 ---
 import imagePlaceholder from '../images/placeholder.png';
 import BasicLayout from '../layouts/BasicLayout.astro';
+const allProjects = Object.values(import.meta.glob('./projectDetails/*.md', { eager: true }));
 ---
 
 <BasicLayout title="Projects">
@@ -10,7 +11,7 @@ import BasicLayout from '../layouts/BasicLayout.astro';
     <Fragment slot="main">
         <h1>Projects</h1>
         <section>
-            <h2>Top Projects</h2>
+            <h2>Top Projects <a href="./projectDetails/project1">This is a test</a></h2>
             <ol class="top-project-list">
                 <li><a href="#project1">
                     <img src={imagePlaceholder.src} alt="Project 1 Name">
@@ -34,43 +35,20 @@ import BasicLayout from '../layouts/BasicLayout.astro';
         <section>
             <h2>Timeline</h2>
             <ul class="timeline-list">
-                <li>
-                    <project-card id="project1">
-                        <p>Month Year</p>
-                        <h3>Project 1 Name</h3>
-                        <img src={imagePlaceholder.src} alt="Project 1 Name">
-                        <div>
-                            <a href="gamelink">Play the Game!</a>
-                            <a href="githubrepo">Github Repo</a>
-                        </div>
-                            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
+                {allProjects.map((project: any) => <li>
+                    <project-card id={project.frontmatter.id}>
+                        <p>{project.frontmatter.pubDate}</p>
+                        <h3>{project.frontmatter.title}</h3>
+                        <img src={project.frontmatter.image.url} alt={project.frontmatter.image.alt}>
+                        <nav>
+                            <a href={project.frontmatter.gameLink}>Play the Game!</a>
+                            <a href={project.frontmatter.githubLink}>Github Repo</a>
+                        </nav>
+                        <p>{project.frontmatter.summary}</p>
+                        <a href={project.url}>Read More</a>
                     </project-card>
-                </li>
-                <li>
-                    <project-card id="project2">
-                        <p>Month Year</p>
-                        <h3>Project 2 Name</h3>
-                        <img src={imagePlaceholder.src} alt="Project 2 Name">
-                        <div>
-                            <a href="gamelink">Play the Game!</a>
-                            <a href="githubrepo">Github Repo</a>
-                        </div>
-                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
-                    </project-card>
-                </li>
-                <li>
-                    <project-card id="project3">
-                        <p>Month Year</p>
-                        <h3>Project 3 Name</h3>
-                        <img src={imagePlaceholder.src} alt="Project 3 Name">
-                        <div>
-                            <a href="gamelink">Play the Game!</a>
-                            <a href="githubrepo">Github Repo</a>
-                        </div>
-                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
-                    </project-card>
-                </li>
-                <li>
+                </li>)}
+                <!-- <li>
                     <project-card id="project4">
                         <p>Month Year</p>
                         <h3>Project 4 Name</h3>
@@ -81,7 +59,7 @@ import BasicLayout from '../layouts/BasicLayout.astro';
                         </div>
                         <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
                     </project-card>
-                </li>
+                </li> -->
             </ul>
         </section>
     </Fragment>
