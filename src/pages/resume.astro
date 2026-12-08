@@ -1,29 +1,9 @@
 ---
-import '../css/styles.css';
 import '../css/resume.css';
-
-import imagePlaceholder from '../images/placeholder.png';
-import githubLogo from '../images/github_logo.png';
-
-import Navigation from '../components/navigation.astro';
+import BasicLayout from '../layouts/BasicLayout.astro';
 ---
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume</title>
-    <link rel="icon" href="favicon.ico">
-    <script> import '../scripts/globals.js'; </script>
-</head>
-
-<body>
-    <header>
-        <Navigation />
-    </header>
-
-    <main>
+<BasicLayout title="About Me">
+    <Fragment slot="main">
         <h1>Resume</h1>
         <dialog id="popup">
             Thank you for downloading!
@@ -32,29 +12,5 @@ import Navigation from '../components/navigation.astro';
         </dialog>
         <button type="button" command="show-modal" commandfor="popup">Download</button><br />
         <iframe src="documents/Resume%20Updated%2010-27-26.pdf" width="600" height="800"></iframe>
-    </main>
-
-    <footer>
-        <nav>
-            <ul>
-                <li><a href="https://github.com/BreeTass">
-                    <img src={githubLogo.src} alt="Github Profile Link" width="30" height="30">
-                </a></li>
-                <li><a href="https://www.linkedin.com/in/bree-tassinari">
-                    <img src={imagePlaceholder.src} alt="Linkedin Profile Link" width="30" height="30">
-                </a></li>
-                <li><a href="https://discord.com/users/515930224052011009">
-                    <img src={imagePlaceholder.src} alt="Discord Profile Link" width="30" height="30">
-                </a></li>
-                <li><a href="https://www.instagram.com/breetassinari/">
-                    <img src={imagePlaceholder.src} alt="Instagram Profile Link" width="30" height="30">
-                </a></li>
-            </ul>
-        </nav>
-
-        <p>Made by Bree Tassinari</p>
-        <button type="button">Back to Top</button>
-    </footer>
-</body>
-
-</html>
+    </Fragment>
+</BasicLayout>

@@ -1,19 +1,31 @@
+main {
+    gap: 5rem;
+}
+
 .personal-info, .profile-picture {
     display: flex;
     flex-direction: row;
 }
 
 #homepage-name {
-    font-size: 5rem;
     padding: 0;
+}
+
+.homepage-nav {
+    margin-top: 2rem;
+}
+
+footer {
+    display: none;
 }
 
 .homepage-nav ul {
     flex-grow: 0;
     background-color: var(--bright-accent-color);
-    padding: 1.5rem;
+    padding: 1rem;
     border-radius: 4rem;
     border: 3px solid var(--dark-accent-color);
+    gap: 1rem;
 }
 
 .personal-info {

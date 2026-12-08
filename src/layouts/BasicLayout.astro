@@ -1,0 +1,37 @@
+---
+import '../css/styles.css';
+import Navigation from '../components/navigation.astro';
+import Footer from '../components/footer.astro';
+
+import imagePlaceholder from '../images/placeholder.png';
+import githubLogo from '../images/github_logo.png';
+
+const { title } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{ title }</title>
+    <script> import '../scripts/globals.js'; </script>
+    <slot name="style" />
+</head>
+
+<body>
+    <header>
+        <Navigation />
+    </header>
+    
+    <main>
+        <slot name="main" />
+    </main>
+
+    <footer>
+        <Footer />
+    </footer>
+</body>
+
+</html>

@@ -1,29 +1,9 @@
 ---
-import '../css/styles.css';
 import '../css/contact.css';
-
-import imagePlaceholder from '../images/placeholder.png';
-import githubLogo from '../images/github_logo.png';
-
-import Navigation from '../components/navigation.astro';
+import BasicLayout from '../layouts/BasicLayout.astro';
 ---
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
-    <link rel="icon" href="favicon.ico">
-    <script> import '../scripts/globals.js'; </script>
-</head>
-
-<body>
-    <header>
-        <Navigation />
-    </header>
-
-    <main>
+<BasicLayout title="Contact">
+    <Fragment slot="main">
         <h1>Contact</h1>
         <h2>Send a message!</h2>
         <form>
@@ -32,32 +12,8 @@ import Navigation from '../components/navigation.astro';
             <label for="email">Email: </label>
             <input type="email" id="email" name="email" required>
             <label for="message">Message: </label>
-            <textarea id="message" name="message">Type your message here...</textarea>
+            <textarea id="message" name="message" placeholder="Type your message here..."></textarea>
             <input type="submit" class="form-button">
         </form>
-    </main>
-
-    <footer>
-        <nav>
-            <ul>
-                <li><a href="https://github.com/BreeTass">
-                    <img src={githubLogo.src} alt="Github Profile Link" width="30" height="30">
-                </a></li>
-                <li><a href="https://www.linkedin.com/in/bree-tassinari">
-                    <img src={imagePlaceholder.src} alt="Linkedin Profile Link" width="30" height="30">
-                </a></li>
-                <li><a href="https://discord.com/users/515930224052011009">
-                    <img src={imagePlaceholder.src} alt="Discord Profile Link" width="30" height="30">
-                </a></li>
-                <li><a href="https://www.instagram.com/breetassinari/">
-                    <img src={imagePlaceholder.src} alt="Instagram Profile Link" width="30" height="30">
-                </a></li>
-            </ul>
-        </nav>
-
-        <p>Made by Bree Tassinari</p>
-        <button type="button">Back to Top</button>
-    </footer>
-</body>
-
-</html>
+    </Fragment>
+</BasicLayout>

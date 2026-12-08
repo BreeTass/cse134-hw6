@@ -1,35 +1,18 @@
 ---
-import '../css/styles.css';
 import '../css/homepage.css';
-
+import BasicLayout from '../layouts/BasicLayout.astro';
 import imagePlaceholder from '../images/placeholder.png';
 import githubLogo from '../images/github_logo.png';
-
-import Navigation from '../components/navigation.astro';
 ---
 
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bree Tassinari's Portfolio</title>
-    <link rel="icon" href="favicon.ico">
-    <script> import '../scripts/globals.js'; </script>
-</head>
-
-<body>
-    <header>
-        <Navigation />
-    </header>
-    
-    <main>
-        <hello-world></hello-world>
-
+<BasicLayout title="Bree Tassinari's Portfolio">
+    <Fragment slot="style">
+        <script>import '../css/homepage.css';</script>
+    </Fragment>
+    <Fragment slot="main">
         <section class="personal-info">
             <section class="name-and-links">
-    
+
                 <h1 id="homepage-name">Bree Tassinari</h1>
                 <h2>Game Programmer & Software Engineer</h2>
                 <nav class="homepage-nav">
@@ -54,7 +37,5 @@ import Navigation from '../components/navigation.astro';
         <div id="welcome-message">
             <h3>Welcome to my site!</h3>
         </div>
-    </main>
-</body>
-
-</html>
+    </Fragment>
+</BasicLayout>
