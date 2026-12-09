@@ -27,7 +27,7 @@ Astro, the site generator, produces all the HTML and CSS files at build time. Ne
 
 ### Question 2 — Testing and Failure Recovery
 
-When the request succeeds, a Pokemon name and image is loaded, and the status message says ‘Status: Request Successful.’ When the internet is blocked, it says ‘Status: Request Failed. Check your internet condition and click to try again.’ When the internet is unblocked, it says ‘Status: Request Successful.’ With JavaScript disabled, it says ‘Enable JavaScript to load live data from this widget.’ All navigation works when JavaScript is disabled. The status message is updated in ‘pokemon-api.js’ in lines 106, 108, 138, and 141. The message for users without JavaScript is on line 25 of ‘about_me.astro’.
+When the request succeeds, a Pokemon name and image is loaded, and the status message says ‘Status: Request Successful.’ When the internet is blocked, it says ‘Status: Request Failed. Check your internet condition and click to try again.’ When the internet is unblocked, it says ‘Status: Request Successful.’ With JavaScript disabled, it says ‘Enable JavaScript to load live data from this widget.’ All navigation works when JavaScript is disabled. The status message is updated in ‘pokemon-api.js’ in lines 106, 108, 138, and 141. The message for users without JavaScript is on line 25 of ‘about-me.astro’.
 
 ### Question 3 — Technical Explanation
 
