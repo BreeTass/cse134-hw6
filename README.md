@@ -1,8 +1,8 @@
 ## Build and Preview Instructions
 
-Node version: `node -v` v26.14.0
+Node version: v26.14.0 `node -v`
 
-Npm version: `npm -v` 11.21.3
+Npm version: 11.21.3 `npm -v`
 
 All commands are run from the root of the project, from a terminal:
 
