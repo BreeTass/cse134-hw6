@@ -23,17 +23,35 @@
     flex-direction: column;
 }
 
-project-card {
+.project-card {
     display: flex;
     flex-direction: column;
 }
 
-project-card img {
+.project-card img {
     width: 80%;
     aspect-ratio: 1.6;
     border-radius: 1rem;
     align-self: center;
     margin: 2rem;
+}
+
+#search-form {
+    padding: 0;
+    max-width: 20rem;
+    flex-direction: row;
+    align-items: center;
+    background-color: transparent;
+
+    input {
+        outline: 2px solid var(--dark-accent-color);
+        
+    }
+
+    p {
+        padding: 0;
+        margin: 0;
+    }
 }
 
 @media (min-width: 700px) {

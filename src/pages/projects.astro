@@ -5,7 +5,10 @@ const allProjects = Object.values(import.meta.glob('./projectDetails/*.md', { ea
 ---
 
 <BasicLayout title="Projects">
-    <link slot="head" rel="stylesheet" href="/css/projects.css">
+    <Fragment slot="head">
+        <link rel="stylesheet" href="/css/projects.css">
+        <script> import '../scripts/SearchBar.js'; </script>
+    </Fragment>
     <Fragment slot="main">
         <h1>Projects</h1>
         <section>
@@ -32,19 +35,23 @@ const allProjects = Object.values(import.meta.glob('./projectDetails/*.md', { ea
 
         <section>
             <h2>Timeline</h2>
+            <form id="search-form">
+                <input id="search-bar" type="search" placeholder="Search..." />
+                <p id="status-message" role="status"></p>
+            </form>
+            <!-- <button class="test-button">Test</button> -->
             <ul class="timeline-list">
-                {allProjects.map((project: any) => <li>
-                    <project-card id={project.frontmatter.id}>
-                        <p>{project.frontmatter.pubDate}</p>
-                        <h3>{project.frontmatter.title}</h3>
-                        <img src={project.frontmatter.image.url} width="500px" alt={project.frontmatter.image.alt}>
-                        <nav>
-                            <a href={project.frontmatter.gameLink}>Play the Game!</a>
-                            <a href={project.frontmatter.githubLink}>Github Repo</a>
-                        </nav>
-                        <p>{project.frontmatter.summary}</p>
-                        <a href={project.url}>Read More</a>
-                    </project-card>
+                {allProjects.map((project: any) =>
+                <li class="project-card" id={project.frontmatter.id}>
+                    <p>{project.frontmatter.pubDate}</p>
+                    <h3 class="title">{project.frontmatter.title}</h3>
+                    <img src={project.frontmatter.image.url} width="500px" alt={project.frontmatter.image.alt}>
+                    <nav>
+                        <a href={project.frontmatter.gameLink}>Play the Game!</a>
+                        <a href={project.frontmatter.githubLink}>Github Repo</a>
+                    </nav>
+                    <p>{project.frontmatter.summary}</p>
+                    <a href={project.url}>Read More</a>
                 </li>)}
             </ul>
         </section>

@@ -1,5 +1,3 @@
-import imagePlaceholder from '../images/placeholder.png';
-
 class PokemonAPI extends HTMLElement {
     pokemonCount = 0;
     pokemonCountRequest;
@@ -70,7 +68,7 @@ class PokemonAPI extends HTMLElement {
             let url = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/' + id + '.png';
             image.src = url;
 
-            name.textContent = 'It\'s ' + titleCase(data.name) + '!';
+            name.textContent = 'It\'s ' + titleCase(data.species.name) + '!';
         });
     }
 
