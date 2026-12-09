@@ -38,14 +38,14 @@
 
 #search-form {
     padding: 0;
-    max-width: 20rem;
     flex-direction: row;
     align-items: center;
+    flex-wrap: wrap;
     background-color: transparent;
 
     input {
         outline: 2px solid var(--dark-accent-color);
-        
+        max-width: 15rem;
     }
 
     p {

@@ -76,7 +76,7 @@ form.addEventListener('submit', async (e) => {
         history.pushState(null, '', url);
     } catch (error) {
         console.log(error);
-        statusMessage.innerText = `Status: Request failed. ${error}. Check your internet status and resubmit to try again.`;
+        statusMessage.innerText = `Status: Request failed. Resubmit to try again. ${error}`;
     }
 });
 
