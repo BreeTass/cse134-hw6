@@ -1,3 +1,16 @@
+## Astro Build Commands
+
+All commands are run from the root of the project, from a terminal:
+
+| Command                   | Action                                           |
+| :------------------------ | :----------------------------------------------- |
+| `npm install`             | Installs dependencies                            |
+| `npm run dev`             | Starts local dev server at `localhost:4321`      |
+| `npm run build`           | Build your production site to `./dist/`          |
+| `npm run preview`         | Preview your build locally, before deploying     |
+| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
+| `npm run astro -- --help` | Get help using the Astro CLI                     |
+
 ## Portfolio Walkthrough
 
 ### Question 1 — Visitor Task and Design Decisions
@@ -41,17 +54,6 @@ The AI first recommended adding line breaks to my script import line. I could be
 
 I originally named the file ‘globals’ because I planned for it to contain JavaScript functionality that would be needed on every page of my portfolio, such as the Theme Toggle button. Keeping all global functionality in one file would make it easier to import this on every page with regular HTML. However, Astro already handles the functionality of writing this import line on every page, so it’s easy enough to split this file into other files. My globals file still only contains code for the theme toggle button, so I would revise the suggestion to just rename the javascript file to ‘page-theme.js.’ After changing the file name, I would need to change the import statement, then test each page to make sure the Theme Toggle button still works.
 
+## Extra Credit
 
-
-## Astro Build Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+The the submit handler is lines 40-81 of src/scripts/SearchBar.js. The fetch request is lines 46-52. The method is line 47, the headers is line 48-50, and the body is line 51. The result is updated by lines 71-76 if successful. The status message is updated on lines 43, 70, and 79. If I removed preventDefault(), the page would refresh with every submit.
