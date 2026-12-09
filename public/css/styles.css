@@ -193,6 +193,10 @@ input, textarea {
     padding: 0.5rem;
 }
 
+input, textarea {
+    outline: 2px solid black;
+}
+
 textarea {
     resize: vertical;
     height: 6rem;

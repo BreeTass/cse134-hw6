@@ -44,7 +44,7 @@
     background-color: transparent;
 
     input {
-        outline: 2px solid var(--dark-accent-color);
+        /* outline: 2px solid var(--dark-accent-color); */
         max-width: 15rem;
     }
 
