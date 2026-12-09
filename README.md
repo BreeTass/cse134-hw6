@@ -1,4 +1,8 @@
-## Astro Build Commands
+## Build and Preview Instructions
+
+Node version: `node -v` v26.14.0
+
+Npm version: `npm -v` 11.21.3
 
 All commands are run from the root of the project, from a terminal:
 
@@ -10,6 +14,24 @@ All commands are run from the root of the project, from a terminal:
 | `npm run preview`         | Preview your build locally, before deploying     |
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
+
+## Rebuild Checks for Parts 1 and 2
+
+Shared layout: src/layouts/BasicLayout.astro
+
+Collection source: src/pages/projectDetails/
+
+Pages affected: src/pages/*.astro  
+Ex: https://regal-lokum-4846c4.netlify.app/
+
+Index: src/pages/projects.astro  
+https://regal-lokum-4846c4.netlify.app/projects/
+
+Detail page: src/layouts/ProjectLayout.astro  
+https://regal-lokum-4846c4.netlify.app/projectdetails/ `name of new md file here` /  
+Ex: https://regal-lokum-4846c4.netlify.app/projectdetails/project1/  
+Look for 'Read More' on the projects page to find links to details pages.
+
 
 ## Portfolio Walkthrough
 
@@ -55,5 +77,7 @@ The AI first recommended adding line breaks to my script import line. I could be
 I originally named the file ‘globals’ because I planned for it to contain JavaScript functionality that would be needed on every page of my portfolio, such as the Theme Toggle button. Keeping all global functionality in one file would make it easier to import this on every page with regular HTML. However, Astro already handles the functionality of writing this import line on every page, so it’s easy enough to split this file into other files. My globals file still only contains code for the theme toggle button, so I would revise the suggestion to just rename the javascript file to ‘page-theme.js.’ After changing the file name, I would need to change the import statement, then test each page to make sure the Theme Toggle button still works.
 
 ## Extra Credit
+
+https://regal-lokum-4846c4.netlify.app/projects/
 
 The the submit handler is lines 40-81 of src/scripts/SearchBar.js. The fetch request is lines 46-52. The method is line 47, the headers is line 48-50, and the body is line 51. The result is updated by lines 71-76 if successful. The status message is updated on lines 43, 70, and 79. If I removed preventDefault(), the page would refresh with every submit.
