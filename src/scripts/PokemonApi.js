@@ -138,7 +138,7 @@ class PokemonAPI extends HTMLElement {
             statusMessage.textContent = 'Status: Request Successful';
             return data;
         } catch (error) {
-            statusMessage.textContent = 'Status: Request Failed. Click to try again.';
+            statusMessage.textContent = 'Status: Request Failed. Check your internet condition and click to try again.';
             console.error('Could not load the message.', error);
         }
 
